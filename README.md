@@ -2,14 +2,6 @@
 
 Welcome to the BookStore project, a full-stack web application built using the MERN stack (MongoDB, Express, React, Node.js). This project provides a platform where users can browse and download books, featuring functionalities such as user authentication, a carousel for featured books, and a modal for login and register.
 
-## Table of Contents
-
-- [Features](#features)
-- [Video Demo](#video-demo)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Technologies Used](#technologies-used)
-
 ## Features
 
 - **User Authentication**: Register and login functionality for users.
@@ -18,8 +10,8 @@ Welcome to the BookStore project, a full-stack web application built using the M
 - **Responsive Design**: Mobile-friendly and responsive layout.
 
 ## Video Demo
+![WhatsApp Image 2025-08-21 at 00 58 20_517e535f](https://github.com/user-attachments/assets/428a4cbf-7ff9-4b61-bbdb-b0a4ba9a1ad0)
 
-[![Watch the video]](https://github.com/user-attachments/assets/9c61eef8-fcb8-48aa-8fc5-01cad989e37d)
 
 ## Installation
 
@@ -34,10 +26,7 @@ Make sure you have the following installed:
 ### Backend Setup
 
 1. Clone the repository:
-
-    ```bash
-    git clone https://github.com/Dharshansk16/Book-Store.git
-    ```
+   
 
 2. Install backend dependencies:
 
